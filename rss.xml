@@ -4,7 +4,7 @@
         <title>Quick RSS 技术资源分享</title>
         <link>https://wangchujiang.com/quick-rss/</link>
         <description>记录并分享最新的技术软件资源，持续更新，随时获取最新动态。</description>
-        <lastBuildDate>Sun, 29 Nov 2026 12:21:33 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 12:23:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>Feed for Node.js</generator>
         <language>en</language>
@@ -15,6 +15,23 @@
         </image>
         <copyright>All rights reserved 2026, Kenny</copyright>
         <atom:link href="https://wangchujiang.com/quick-rss/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Chief - 原生 macOS AI 编程代理管理工具（AI Agent Manager）]]></title>
+            <link>https://wangchujiang.com/quick-rss/issue/469.html</link>
+            <guid isPermaLink="false">469</guid>
+            <pubDate>Sun, 29 Nov 2026 12:22:45 GMT</pubDate>
+            <description><![CDATA[可以把 Codex、Claude Code 等不同 AI 编程代理集中到一个应用里管理和协作。 它像一个 AI 程序员团队的指挥中心，你负责分配任务，多个 AI Agent 负责执行。]]></description>
+            <content:encoded><![CDATA[<p>可以把 Codex、Claude Code 等不同 AI 编程代理集中到一个应用里管理和协作。</p>
+<img alt="Chief" src="https://github.com/user-attachments/assets/68c6c7da-f218-49cc-84fc-ee76eeb78c2f">
+<p>它像一个 AI 程序员团队的指挥中心，你负责分配任务，多个 AI Agent 负责执行。</p><br /><br />
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/469" target="_blank">#469</a> • 
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/new/choose" target="_blank">投稿/推荐/自荐</a> • 
+      <a href="https://wangchujiang.com/quick-rss/feeds/index.html" target="_blank">Quick RSS</a> • 
+      <a href="https://github.com/jaywcjlove" target="_blank">@jaywcjlove</a>
+      ]]></content:encoded>
+            <author>jaywcjlove</author>
+            <enclosure url="https://github.com/user-attachments/assets/68c6c7da-f218-49cc-84fc-ee76eeb78c2f" length="0" type="image//user-attachments/assets/68c6c7da-f218-49cc-84fc-ee76eeb78c2f"/>
+        </item>
         <item>
             <title><![CDATA[Aligno - macOS 轻量级窗口布局工具]]></title>
             <link>https://wangchujiang.com/quick-rss/issue/468.html</link>

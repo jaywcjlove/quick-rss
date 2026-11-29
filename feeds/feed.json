@@ -11,6 +11,19 @@
     },
     "items": [
         {
+            "id": "469",
+            "content_html": "<p>可以把 Codex、Claude Code 等不同 AI 编程代理集中到一个应用里管理和协作。</p>\n<img alt=\"Chief\" src=\"https://github.com/user-attachments/assets/68c6c7da-f218-49cc-84fc-ee76eeb78c2f\">\n<p>它像一个 AI 程序员团队的指挥中心，你负责分配任务，多个 AI Agent 负责执行。</p><br /><br />\n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/469\" target=\"_blank\">#469</a> • \n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/new/choose\" target=\"_blank\">投稿/推荐/自荐</a> • \n      <a href=\"https://wangchujiang.com/quick-rss/feeds/index.html\" target=\"_blank\">Quick RSS</a> • \n      <a href=\"https://github.com/jaywcjlove\" target=\"_blank\">@jaywcjlove</a>\n      ",
+            "url": "https://wangchujiang.com/quick-rss/issue/469.html",
+            "title": "Chief - 原生 macOS AI 编程代理管理工具（AI Agent Manager）",
+            "summary": "可以把 Codex、Claude Code 等不同 AI 编程代理集中到一个应用里管理和协作。 它像一个 AI 程序员团队的指挥中心，你负责分配任务，多个 AI Agent 负责执行。",
+            "image": "https://github.com/user-attachments/assets/68c6c7da-f218-49cc-84fc-ee76eeb78c2f",
+            "date_modified": "2026-11-29T12:22:45.000Z",
+            "author": {
+                "name": "jaywcjlove",
+                "url": "https://avatars.githubusercontent.com/u/1680273?v=4"
+            }
+        },
+        {
             "id": "468",
             "content_html": "<p>Aligno 是一款轻量的 macOS 窗口管理工具。拖到边缘即可吸附，按下快捷键即可分屏。没有多余界面，只在你需要时出现。</p>\n<h3>核心能力</h3>\n<ul>\n<li>15 种布局：左右/上下半屏、四个四分之一、最大化、居中、三等分、左/右三分之二，覆盖常见分屏需求。</li>\n<li>全局快捷键：以 Control+Option 为组合键：方向键半屏、UIJK 四角、回车最大化、C 居中、DFG 三等分、ET 三分之二。</li>\n<li>拖拽吸附：把窗口拖到屏幕边缘或四角时显示蓝色半透明落位预览，松手即吸附；仅识别标题栏拖拽，不误触选文字或拖图片。</li>\n<li>多显示器：按前台窗口中心或鼠标位置选择屏幕，基于可见区域计算，自动避开菜单栏与 Dock。</li>\n<li>菜单栏操作：所有布局、切换显示器、还原、忽略当前应用都能在菜单栏完成，快捷键可一键关闭以释放按键。</li>\n<li>窗口还原：记录被调整前的原始位置，用还原快捷键即可一键回到调整前的尺寸与位置。</li>\n<li>忽略应用：对特定应用关闭快捷键与拖拽吸附，设置持久保存。</li>\n<li>多语言界面：内置简体中文、英文、德语、法语、俄语、日语、西班牙语，设置页随时切换，无需重启。</li>\n<li></li>\n</ul>\n<img width=\"612\" height=\"1410\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c87acf92-b146-4be7-81da-216d9e32fc07\"><br /><br />\n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/468\" target=\"_blank\">#468</a> • \n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/new/choose\" target=\"_blank\">投稿/推荐/自荐</a> • \n      <a href=\"https://wangchujiang.com/quick-rss/feeds/index.html\" target=\"_blank\">Quick RSS</a> • \n      <a href=\"https://github.com/fukai7722\" target=\"_blank\">@fukai7722</a>\n      ",
             "url": "https://wangchujiang.com/quick-rss/issue/468.html",

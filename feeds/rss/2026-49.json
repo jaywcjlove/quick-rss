@@ -1,5 +1,19 @@
 [
   {
+    "id": "469",
+    "url": "https://wangchujiang.com/quick-rss/issue/469.html",
+    "title": "Chief - 原生 macOS AI 编程代理管理工具（AI Agent Manager）",
+    "content_html": "<p>可以把 Codex、Claude Code 等不同 AI 编程代理集中到一个应用里管理和协作。</p>\n<img alt=\"Chief\" src=\"https://github.com/user-attachments/assets/68c6c7da-f218-49cc-84fc-ee76eeb78c2f\">\n<p>它像一个 AI 程序员团队的指挥中心，你负责分配任务，多个 AI Agent 负责执行。</p>",
+    "summary": "可以把 Codex、Claude Code 等不同 AI 编程代理集中到一个应用里管理和协作。 它像一个 AI 程序员团队的指挥中心，你负责分配任务，多个 AI Agent 负责执行。",
+    "banner_image": null,
+    "date_published": "2026-11-29T12:22:45Z",
+    "author": {
+      "name": "jaywcjlove",
+      "link": "https://avatars.githubusercontent.com/u/1680273?v=4"
+    },
+    "markdownContent": "可以把 Codex、Claude Code 等不同 AI 编程代理集中到一个应用里管理和协作。\n\n<img alt=\"Chief\" src=\"https://github.com/user-attachments/assets/68c6c7da-f218-49cc-84fc-ee76eeb78c2f\" />\n\n它像一个 AI 程序员团队的指挥中心，你负责分配任务，多个 AI Agent 负责执行。"
+  },
+  {
     "id": "468",
     "url": "https://wangchujiang.com/quick-rss/issue/468.html",
     "title": "Aligno - macOS 轻量级窗口布局工具",

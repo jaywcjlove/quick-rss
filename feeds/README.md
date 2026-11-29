@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [Aligno - macOS 轻量级窗口布局工具](https://wangchujiang.com/quick-rss/issue/468.html) 
+
+![](https://github.com/user-attachments/assets/c87acf92-b146-4be7-81da-216d9e32fc07)
+
+Aligno 是一款轻量的 macOS 窗口管理工具。拖到边缘即可吸附，按下快捷键即可分屏。没有多余界面，只在你需要时出现。 核心能力 15 种布局：左右/上下半屏、四个四分之一、最大化、居中、三等分、左/右三分之二，覆盖常见分屏需求。 全局快捷键：以 Control+Option 为组合键：方向键半屏、UIJK 四角、回车最大化、C 居中、DFG 三等分、ET 三分之二。 拖拽吸附：把窗口拖到屏 ([#468](https://github.com/jaywcjlove/quick-rss/issues/468) - [@fukai7722](https://github.com/fukai7722))
 ## [Filetor - 免费开源的 macOS 双栏文件管理器，使用 Swift 和 SwiftUI 开发。](https://wangchujiang.com/quick-rss/issue/465.html) 
 
 ![](https://github.com/user-attachments/assets/1d52d2ae-f56e-4289-a2ba-8d0432843792)

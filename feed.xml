@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>quick-rss-feed</id>
     <title>Quick RSS 技术资源分享</title>
-    <updated>2026-11-29T12:23:08.494Z</updated>
+    <updated>2026-11-30T02:30:06.158Z</updated>
     <generator>Feed for Node.js</generator>
     <author>
         <name>Kenny</name>
@@ -14,7 +14,7 @@
     <subtitle>记录并分享最新的技术软件资源，持续更新，随时获取最新动态。</subtitle>
     <logo>https://wangchujiang.com/quick-rss/assets/logo.png</logo>
     <icon>https://wangchujiang.com/quick-rss/assets/logo.png</icon>
-    <rights>All rights reserved 2026, Kenny</rights>
+    <rights>All rights reserved 2024, Kenny</rights>
     <entry>
         <title type="html"><![CDATA[Chief - 原生 macOS AI 编程代理管理工具（AI Agent Manager）]]></title>
         <id>469</id>

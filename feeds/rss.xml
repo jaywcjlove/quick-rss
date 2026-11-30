@@ -4,7 +4,7 @@
         <title>Quick RSS 技术资源分享</title>
         <link>https://wangchujiang.com/quick-rss/</link>
         <description>记录并分享最新的技术软件资源，持续更新，随时获取最新动态。</description>
-        <lastBuildDate>Sun, 29 Nov 2026 12:23:08 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 02:30:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>Feed for Node.js</generator>
         <language>en</language>
@@ -13,7 +13,7 @@
             <url>https://wangchujiang.com/quick-rss/assets/logo.png</url>
             <link>https://wangchujiang.com/quick-rss/</link>
         </image>
-        <copyright>All rights reserved 2026, Kenny</copyright>
+        <copyright>All rights reserved 2024, Kenny</copyright>
         <atom:link href="https://wangchujiang.com/quick-rss/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
             <title><![CDATA[Chief - 原生 macOS AI 编程代理管理工具（AI Agent Manager）]]></title>

@@ -1,5 +1,19 @@
 [
   {
+    "id": "471",
+    "url": "https://wangchujiang.com/quick-rss/issue/471.html",
+    "title": "Douzy - 可能是颜值最高的视频下载工具，支持抖音、TikTok、YouTube、Telegram、X（macOS / Windows）",
+    "content_html": "<p>Douzy 是 macOS 和 Windows 上的视频下载工具。粘贴抖音、TikTok、YouTube、Telegram 或 X 的链接，它会自动认出链接类型，在后台下载到本机的作品档案里，下完在应用里直接浏览。</p>\n<h3>界面</h3>\n<ul>\n<li>浅色、深色两套主题</li>\n<li>猫咪线稿插画和小动效</li>\n<li>侧栏顶部一排图标，五个平台一键切换</li>\n<li>任务中心一屏看完每个任务的进度和失败原因</li>\n</ul>\n<img alt=\"Douzy 深色界面\" src=\"https://godouzy.com/shots/douyin-dark.webp\">\n<p>支持 Apple 芯片和 Intel 的 Mac，不用注册 Douzy 账号。请只保存你有权保存的内容。</p>",
+    "summary": "Douzy 是 macOS 和 Windows 上的视频下载工具。粘贴抖音、TikTok、YouTube、Telegram 或 X 的链接，它会自动认出链接类型，在后台下载到本机的作品档案里，下完在应用里直接浏览。 ### 界面 - 浅色、深色两套主题 - 猫咪线稿插画和小动效 - 侧栏顶部一排图标，五个平台一键切换 - 任务中心一屏看完每个任务的进度和失败原因 支持 Apple 芯片和 Inte",
+    "banner_image": null,
+    "date_published": "2026-12-01T00:28:50Z",
+    "author": {
+      "name": "jiji262",
+      "link": "https://avatars.githubusercontent.com/u/168751?v=4"
+    },
+    "markdownContent": "Douzy 是 macOS 和 Windows 上的视频下载工具。粘贴抖音、TikTok、YouTube、Telegram 或 X 的链接，它会自动认出链接类型，在后台下载到本机的作品档案里，下完在应用里直接浏览。\n\n### 界面\n\n- 浅色、深色两套主题\n- 猫咪线稿插画和小动效\n- 侧栏顶部一排图标，五个平台一键切换\n- 任务中心一屏看完每个任务的进度和失败原因\n\n<img alt=\"Douzy 深色界面\" src=\"https://godouzy.com/shots/douyin-dark.webp\" />\n\n支持 Apple 芯片和 Intel 的 Mac，不用注册 Douzy 账号。请只保存你有权保存的内容。"
+  },
+  {
     "id": "469",
     "url": "https://wangchujiang.com/quick-rss/issue/469.html",
     "title": "Chief - 原生 macOS AI 编程代理管理工具（AI Agent Manager）",

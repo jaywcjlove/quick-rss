@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [Douzy - 可能是颜值最高的视频下载工具，支持抖音、TikTok、YouTube、Telegram、X（macOS / Windows）](https://wangchujiang.com/quick-rss/issue/471.html) 
+
+![](https://godouzy.com/shots/douyin-dark.webp)
+
+Douzy 是 macOS 和 Windows 上的视频下载工具。粘贴抖音、TikTok、YouTube、Telegram 或 X 的链接，它会自动认出链接类型，在后台下载到本机的作品档案里，下完在应用里直接浏览。 界面 浅色、深色两套主题 猫咪线稿插画和小动效 侧栏顶部一排图标，五个平台一键切换 任务中心一屏看完每个任务的进度和失败原因 支持 Apple 芯片和 Intel 的 Mac，不用注册 ([#471](https://github.com/jaywcjlove/quick-rss/issues/471) - [@jiji262](https://github.com/jiji262))
 ## [Chief - 原生 macOS AI 编程代理管理工具（AI Agent Manager）](https://wangchujiang.com/quick-rss/issue/469.html) 
 
 ![](https://github.com/user-attachments/assets/68c6c7da-f218-49cc-84fc-ee76eeb78c2f)

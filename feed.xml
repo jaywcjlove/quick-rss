@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>quick-rss-feed</id>
     <title>Quick RSS 技术资源分享</title>
-    <updated>2026-11-30T02:30:06.158Z</updated>
+    <updated>2026-12-01T03:58:33.373Z</updated>
     <generator>Feed for Node.js</generator>
     <author>
         <name>Kenny</name>
@@ -14,7 +14,38 @@
     <subtitle>记录并分享最新的技术软件资源，持续更新，随时获取最新动态。</subtitle>
     <logo>https://wangchujiang.com/quick-rss/assets/logo.png</logo>
     <icon>https://wangchujiang.com/quick-rss/assets/logo.png</icon>
-    <rights>All rights reserved 2024, Kenny</rights>
+    <rights>All rights reserved 2026, Kenny</rights>
+    <entry>
+        <title type="html"><![CDATA[Douzy - 可能是颜值最高的视频下载工具，支持抖音、TikTok、YouTube、Telegram、X（macOS / Windows）]]></title>
+        <id>471</id>
+        <link href="https://wangchujiang.com/quick-rss/issue/471.html"/>
+        <link rel="enclosure" href="https://godouzy.com/shots/douyin-dark.webp" type="image/webp"/>
+        <updated>2026-12-01T00:28:50.000Z</updated>
+        <summary type="html"><![CDATA[Douzy 是 macOS 和 Windows 上的视频下载工具。粘贴抖音、TikTok、YouTube、Telegram 或 X 的链接，它会自动认出链接类型，在后台下载到本机的作品档案里，下完在应用里直接浏览。 界面 浅色、深色两套主题 猫咪线稿插画和小动效 侧栏顶部一排图标，五个平台一键切换 任务中心一屏看完每个任务的进度和失败原因 支持 Apple 芯片和 Intel 的 Mac，不用注册]]></summary>
+        <content type="html"><![CDATA[<p>Douzy 是 macOS 和 Windows 上的视频下载工具。粘贴抖音、TikTok、YouTube、Telegram 或 X 的链接，它会自动认出链接类型，在后台下载到本机的作品档案里，下完在应用里直接浏览。</p>
+<h3>界面</h3>
+<ul>
+<li>浅色、深色两套主题</li>
+<li>猫咪线稿插画和小动效</li>
+<li>侧栏顶部一排图标，五个平台一键切换</li>
+<li>任务中心一屏看完每个任务的进度和失败原因</li>
+</ul>
+<img alt="Douzy 深色界面" src="https://godouzy.com/shots/douyin-dark.webp">
+<p>支持 Apple 芯片和 Intel 的 Mac，不用注册 Douzy 账号。请只保存你有权保存的内容。</p><br /><br />
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/471" target="_blank">#471</a> • 
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/new/choose" target="_blank">投稿/推荐/自荐</a> • 
+      <a href="https://wangchujiang.com/quick-rss/feeds/index.html" target="_blank">Quick RSS</a> • 
+      <a href="https://github.com/jiji262" target="_blank">@jiji262</a>
+      ]]></content>
+        <author>
+            <name>jiji262</name>
+            <uri>https://avatars.githubusercontent.com/u/168751?v=4</uri>
+        </author>
+        <contributor>
+            <name>jiji262</name>
+            <uri>https://avatars.githubusercontent.com/u/168751?v=4</uri>
+        </contributor>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Chief - 原生 macOS AI 编程代理管理工具（AI Agent Manager）]]></title>
         <id>469</id>

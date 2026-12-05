@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [101movies：纯前端开源影视网站，支持多端适配与多季聚合](https://wangchujiang.com/quick-rss/issue/474.html) 
+
+![](https://repository-images.githubusercontent.com/1289511197/4b2474a7-cf3e-4070-9264-628db2bf98a8)
+
+101movies 是一个轻量级的纯前端开源影视网站，无需安装客户端，打开浏览器即可使用。界面参考 Netflix 风格，免登录且无网页广告，适合在电脑、手机、平板和智能电视浏览器上直接观看。 主要特性 多端适配：纯原生 HTML/CSS/JS 构建，针对电脑、手机、平板和智能电视浏览器优化 多季聚合：将同一部剧的不同季整合在同一个界面里，切季选集不用反复搜索 广告过滤：网页本身无广告，并尽量过滤 ([#474](https://github.com/jaywcjlove/quick-rss/issues/474) - [@dexterchock](https://github.com/dexterchock))
 ## [Douzy - 可能是颜值最高的视频下载工具，支持抖音、TikTok、YouTube、Telegram、X（macOS / Windows）](https://wangchujiang.com/quick-rss/issue/471.html) 
 
 ![](https://godouzy.com/shots/douyin-dark.webp)

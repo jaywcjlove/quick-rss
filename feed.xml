@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>quick-rss-feed</id>
     <title>Quick RSS 技术资源分享</title>
-    <updated>2026-12-01T03:58:33.373Z</updated>
+    <updated>2026-12-05T02:28:02.821Z</updated>
     <generator>Feed for Node.js</generator>
     <author>
         <name>Kenny</name>
@@ -15,6 +15,37 @@
     <logo>https://wangchujiang.com/quick-rss/assets/logo.png</logo>
     <icon>https://wangchujiang.com/quick-rss/assets/logo.png</icon>
     <rights>All rights reserved 2026, Kenny</rights>
+    <entry>
+        <title type="html"><![CDATA[101movies：纯前端开源影视网站，支持多端适配与多季聚合]]></title>
+        <id>474</id>
+        <link href="https://wangchujiang.com/quick-rss/issue/474.html"/>
+        <link rel="enclosure" href="https://repository-images.githubusercontent.com/1289511197/4b2474a7-cf3e-4070-9264-628db2bf98a8" type="image//1289511197/4b2474a7-cf3e-4070-9264-628db2bf98a8"/>
+        <updated>2026-12-04T19:51:07.000Z</updated>
+        <summary type="html"><![CDATA[101movies 是一个轻量级的纯前端开源影视网站，无需安装客户端，打开浏览器即可使用。界面参考 Netflix 风格，免登录且无网页广告，适合在电脑、手机、平板和智能电视浏览器上直接观看。 主要特性 多端适配：纯原生 HTML/CSS/JS 构建，针对电脑、手机、平板和智能电视浏览器优化 多季聚合：将同一部剧的不同季整合在同一个界面里，切季选集不用反复搜索 广告过滤：网页本身无广告，并尽量过滤]]></summary>
+        <content type="html"><![CDATA[<p><img src="https://repository-images.githubusercontent.com/1289511197/4b2474a7-cf3e-4070-9264-628db2bf98a8" alt="101movies"></p>
+<p>101movies 是一个轻量级的纯前端开源影视网站，无需安装客户端，打开浏览器即可使用。界面参考 Netflix 风格，免登录且无网页广告，适合在电脑、手机、平板和智能电视浏览器上直接观看。</p>
+<h3>主要特性</h3>
+<ul>
+<li>多端适配：纯原生 HTML/CSS/JS 构建，针对电脑、手机、平板和智能电视浏览器优化</li>
+<li>多季聚合：将同一部剧的不同季整合在同一个界面里，切季选集不用反复搜索</li>
+<li>广告过滤：网页本身无广告，并尽量过滤去除了视频流中的切片广告</li>
+<li>跨设备同步：免注册账号即可支持多设备同步观看进度</li>
+<li>开源轻量：纯静态前端架构，代码完全开源</li>
+</ul><br /><br />
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/474" target="_blank">#474</a> • 
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/new/choose" target="_blank">投稿/推荐/自荐</a> • 
+      <a href="https://wangchujiang.com/quick-rss/feeds/index.html" target="_blank">Quick RSS</a> • 
+      <a href="https://github.com/dexterchock" target="_blank">@dexterchock</a>
+      ]]></content>
+        <author>
+            <name>dexterchock</name>
+            <uri>https://avatars.githubusercontent.com/u/122592855?v=4</uri>
+        </author>
+        <contributor>
+            <name>dexterchock</name>
+            <uri>https://avatars.githubusercontent.com/u/122592855?v=4</uri>
+        </contributor>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Douzy - 可能是颜值最高的视频下载工具，支持抖音、TikTok、YouTube、Telegram、X（macOS / Windows）]]></title>
         <id>471</id>

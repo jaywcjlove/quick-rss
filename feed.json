@@ -11,6 +11,19 @@
     },
     "items": [
         {
+            "id": "474",
+            "content_html": "<p><img src=\"https://repository-images.githubusercontent.com/1289511197/4b2474a7-cf3e-4070-9264-628db2bf98a8\" alt=\"101movies\"></p>\n<p>101movies 是一个轻量级的纯前端开源影视网站，无需安装客户端，打开浏览器即可使用。界面参考 Netflix 风格，免登录且无网页广告，适合在电脑、手机、平板和智能电视浏览器上直接观看。</p>\n<h3>主要特性</h3>\n<ul>\n<li>多端适配：纯原生 HTML/CSS/JS 构建，针对电脑、手机、平板和智能电视浏览器优化</li>\n<li>多季聚合：将同一部剧的不同季整合在同一个界面里，切季选集不用反复搜索</li>\n<li>广告过滤：网页本身无广告，并尽量过滤去除了视频流中的切片广告</li>\n<li>跨设备同步：免注册账号即可支持多设备同步观看进度</li>\n<li>开源轻量：纯静态前端架构，代码完全开源</li>\n</ul><br /><br />\n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/474\" target=\"_blank\">#474</a> • \n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/new/choose\" target=\"_blank\">投稿/推荐/自荐</a> • \n      <a href=\"https://wangchujiang.com/quick-rss/feeds/index.html\" target=\"_blank\">Quick RSS</a> • \n      <a href=\"https://github.com/dexterchock\" target=\"_blank\">@dexterchock</a>\n      ",
+            "url": "https://wangchujiang.com/quick-rss/issue/474.html",
+            "title": "101movies：纯前端开源影视网站，支持多端适配与多季聚合",
+            "summary": "101movies 是一个轻量级的纯前端开源影视网站，无需安装客户端，打开浏览器即可使用。界面参考 Netflix 风格，免登录且无网页广告，适合在电脑、手机、平板和智能电视浏览器上直接观看。 主要特性 多端适配：纯原生 HTML/CSS/JS 构建，针对电脑、手机、平板和智能电视浏览器优化 多季聚合：将同一部剧的不同季整合在同一个界面里，切季选集不用反复搜索 广告过滤：网页本身无广告，并尽量过滤",
+            "image": "https://repository-images.githubusercontent.com/1289511197/4b2474a7-cf3e-4070-9264-628db2bf98a8",
+            "date_modified": "2026-12-04T19:51:07.000Z",
+            "author": {
+                "name": "dexterchock",
+                "url": "https://avatars.githubusercontent.com/u/122592855?v=4"
+            }
+        },
+        {
             "id": "471",
             "content_html": "<p>Douzy 是 macOS 和 Windows 上的视频下载工具。粘贴抖音、TikTok、YouTube、Telegram 或 X 的链接，它会自动认出链接类型，在后台下载到本机的作品档案里，下完在应用里直接浏览。</p>\n<h3>界面</h3>\n<ul>\n<li>浅色、深色两套主题</li>\n<li>猫咪线稿插画和小动效</li>\n<li>侧栏顶部一排图标，五个平台一键切换</li>\n<li>任务中心一屏看完每个任务的进度和失败原因</li>\n</ul>\n<img alt=\"Douzy 深色界面\" src=\"https://godouzy.com/shots/douyin-dark.webp\">\n<p>支持 Apple 芯片和 Intel 的 Mac，不用注册 Douzy 账号。请只保存你有权保存的内容。</p><br /><br />\n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/471\" target=\"_blank\">#471</a> • \n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/new/choose\" target=\"_blank\">投稿/推荐/自荐</a> • \n      <a href=\"https://wangchujiang.com/quick-rss/feeds/index.html\" target=\"_blank\">Quick RSS</a> • \n      <a href=\"https://github.com/jiji262\" target=\"_blank\">@jiji262</a>\n      ",
             "url": "https://wangchujiang.com/quick-rss/issue/471.html",

@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [Ramo — 原生 macOS Git 图形客户端（Git GUI）](https://wangchujiang.com/quick-rss/issue/479.html) 
+
+![](https://github.com/user-attachments/assets/d3d40823-dfe0-4fa9-938b-3873c136b149)
+
+Ramo — 原生 macOS Git 图形客户端（Git GUI），可以理解为 Sourcetree、GitKraken、Tower 这一类工具的平替。 让 Git 操作更直观、更安全，尤其是避免误操作导致代码丢失。 普通 Git GUI 帮你执行 Git 命令；Ramo 更进一步，努力让你在执行危险操作之前知道会发生什么，并且在出错后有机会恢复。 ([#479](https://github.com/jaywcjlove/quick-rss/issues/479) - [@jaywcjlove](https://github.com/jaywcjlove))
 ## [屉 · Cabinet｜给 Mac 菜单栏添个床头柜，按场景收纳、切换图标](https://wangchujiang.com/quick-rss/issue/478.html) 
 
 ![](https://q1ngsong.github.io/Cabinet/assets/images/cabinet-demo-zh-CN.png)

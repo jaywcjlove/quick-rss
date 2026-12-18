@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [屉 · Cabinet｜给 Mac 菜单栏添个床头柜，按场景收纳、切换图标](https://wangchujiang.com/quick-rss/issue/478.html) 
+
+![](https://q1ngsong.github.io/Cabinet/assets/images/cabinet-demo-zh-CN.png)
+
+大家好，我是屉（Cabinet）的开发者。屉是一款免费开源的 Mac 菜单栏管理工具。 有天晚上躺在床上，看着旁边的床头柜，我忽然想到，为什么不能像整理床头柜一样整理 Mac 的菜单栏？ 在意的，留在柜面。其余的，收进抽屉。 每天都要用的东西放在床头柜的桌面上，伸手就能拿到。在屉里，想让图标常驻菜单栏，只要不把它分配到任何一行就好。 其他图标按场景收进不同的抽屉。打开托盘，每一行就是一个抽屉，你可 ([#478](https://github.com/jaywcjlove/quick-rss/issues/478) - [@Q1ngS0ng](https://github.com/Q1ngS0ng))
 ## [101movies：纯前端开源影视网站，支持多端适配与多季聚合](https://wangchujiang.com/quick-rss/issue/474.html) 
 
 ![](https://repository-images.githubusercontent.com/1289511197/4b2474a7-cf3e-4070-9264-628db2bf98a8)

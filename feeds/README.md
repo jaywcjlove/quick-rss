@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [DockDart — 款 macOS 全能型增强程序坞（Dock）和快捷启动工具。](https://wangchujiang.com/quick-rss/issue/485.html) 
+
+![](https://github.com/user-attachments/assets/1ac89a14-617c-4a52-ab94-c35bf7aca97f)
+
+它想把 Mac 上常用的所有东西都集中到一个地方：应用程序、浏览器标签页、AI 对话、聊天、文件、音乐、系统设置和快捷操作，让你不用反复切换窗口或打开 Finder，就能快速找到并执行操作。 它不只是一个 Dock 美化工具，更像是一个整合了应用启动器、窗口管理器、文件管理器和快捷操作面板的 macOS 效率工具。 ([#485](https://github.com/jaywcjlove/quick-rss/issues/485) - [@jaywcjlove](https://github.com/jaywcjlove))
 ## [Mac 窗口切换管理 - DockGo](https://wangchujiang.com/quick-rss/issue/484.html) 
 
 ![](https://github.com/user-attachments/assets/ef947828-6279-49cf-9f8c-46ff30163059)

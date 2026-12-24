@@ -11,6 +11,19 @@
     },
     "items": [
         {
+            "id": "484",
+            "content_html": "<p>大家好，我是 DockGo 的开发者，来自荐一下这款 Mac 窗口切换器。</p>\n<p>做它的起因很简单：Command-Tab 只在应用图标之间切换，同一个应用开了七八个窗口时，还得再按 Command-~ 挨个找。窗口一多，切窗口就成了碰运气。</p>\n<img alt=\"DockGo\" src=\"https://github.com/user-attachments/assets/ef947828-6279-49cf-9f8c-46ff30163059\">\n<p>DockGo 的思路是「一个应用一个全局快捷键」：在任何界面按住快捷键，这个应用全部窗口的实时画面缩略图直接摆出来，看着画面选，松开按键直达目标窗口。应用没运行就帮你启动；只有一个窗口就立即置顶；已最小化、藏在其他桌面空间的窗口也能一把抓回来。</p>\n<p>除了切换，窗口管理也顺手做进了同一个动作里：按住不松，W 连续关窗、M 最小化、F 全屏，再按一下 Q 弹出分屏布局（九档网格 / 圆环两种选法），松开自动落位。另有全局面板（默认接管 ⌘Tab）一屏看全所有应用窗口、切完自动清场的专注模式、程序坞图标点击 / 悬浮预览，以及四套可全局换肤的面板主题。</p>\n<p>实时预览基于 ScreenCaptureKit，帧率 15–60fps 可选；macOS 12 及以上可用，Apple 芯片与 Intel 通用，界面支持 9 种语言；macOS 26 起自动启用液态玻璃界面，低版本降级为系统毛玻璃，功能不受影响。</p>\n<p>官网免费下载：<a href=\"https://dockgo.cn\">https://dockgo.cn</a> ，首次启动有分步权限引导，几分钟上手。内容创作者还可以免费获得授权，欢迎试用后到官网留言反馈。</p><br /><br />\n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/484\" target=\"_blank\">#484</a> • \n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/new/choose\" target=\"_blank\">投稿/推荐/自荐</a> • \n      <a href=\"https://wangchujiang.com/quick-rss/feeds/index.html\" target=\"_blank\">Quick RSS</a> • \n      <a href=\"https://github.com/soonxf\" target=\"_blank\">@soonxf</a>\n      ",
+            "url": "https://wangchujiang.com/quick-rss/issue/484.html",
+            "title": "Mac 窗口切换管理 - DockGo",
+            "summary": "大家好，我是 DockGo 的开发者，来自荐一下这款 Mac 窗口切换器。 做它的起因很简单：Command-Tab 只在应用图标之间切换，同一个应用开了七八个窗口时，还得再按 Command-~ 挨个找。窗口一多，切窗口就成了碰运气。 DockGo 的思路是「一个应用一个全局快捷键」：在任何界面按住快捷键，这个应用全部窗口的实时画面缩略图直接摆出来，看着画面选，松开按键直达目标窗口。应用没运行就",
+            "image": "https://github.com/user-attachments/assets/ef947828-6279-49cf-9f8c-46ff30163059",
+            "date_modified": "2026-12-24T01:35:31.000Z",
+            "author": {
+                "name": "soonxf",
+                "url": "https://avatars.githubusercontent.com/u/43446813?v=4"
+            }
+        },
+        {
             "id": "479",
             "content_html": "<p>Ramo — 原生 macOS Git 图形客户端（Git GUI），可以理解为 Sourcetree、GitKraken、Tower 这一类工具的平替。</p>\n<img alt=\"Ramo\" src=\"https://github.com/user-attachments/assets/d3d40823-dfe0-4fa9-938b-3873c136b149\">\n<p>让 Git 操作更直观、更安全，尤其是避免误操作导致代码丢失。</p>\n<p>普通 Git GUI 帮你执行 Git 命令；Ramo 更进一步，努力让你在执行危险操作之前知道会发生什么，并且在出错后有机会恢复。</p><br /><br />\n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/479\" target=\"_blank\">#479</a> • \n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/new/choose\" target=\"_blank\">投稿/推荐/自荐</a> • \n      <a href=\"https://wangchujiang.com/quick-rss/feeds/index.html\" target=\"_blank\">Quick RSS</a> • \n      <a href=\"https://github.com/jaywcjlove\" target=\"_blank\">@jaywcjlove</a>\n      ",
             "url": "https://wangchujiang.com/quick-rss/issue/479.html",

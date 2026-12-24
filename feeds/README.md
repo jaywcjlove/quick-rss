@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [Mac 窗口切换管理 - DockGo](https://wangchujiang.com/quick-rss/issue/484.html) 
+
+![](https://github.com/user-attachments/assets/ef947828-6279-49cf-9f8c-46ff30163059)
+
+大家好，我是 DockGo 的开发者，来自荐一下这款 Mac 窗口切换器。 做它的起因很简单：Command-Tab 只在应用图标之间切换，同一个应用开了七八个窗口时，还得再按 Command-~ 挨个找。窗口一多，切窗口就成了碰运气。 DockGo 的思路是「一个应用一个全局快捷键」：在任何界面按住快捷键，这个应用全部窗口的实时画面缩略图直接摆出来，看着画面选，松开按键直达目标窗口。应用没运行就 ([#484](https://github.com/jaywcjlove/quick-rss/issues/484) - [@soonxf](https://github.com/soonxf))
 ## [Ramo — 原生 macOS Git 图形客户端（Git GUI）](https://wangchujiang.com/quick-rss/issue/479.html) 
 
 ![](https://github.com/user-attachments/assets/d3d40823-dfe0-4fa9-938b-3873c136b149)

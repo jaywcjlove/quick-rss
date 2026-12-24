@@ -4,7 +4,7 @@
         <title>Quick RSS 技术资源分享</title>
         <link>https://wangchujiang.com/quick-rss/</link>
         <description>记录并分享最新的技术软件资源，持续更新，随时获取最新动态。</description>
-        <lastBuildDate>Thu, 24 Dec 2026 04:39:13 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 04:43:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>Feed for Node.js</generator>
         <language>en</language>
@@ -15,6 +15,23 @@
         </image>
         <copyright>All rights reserved 2026, Kenny</copyright>
         <atom:link href="https://wangchujiang.com/quick-rss/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[DockDart — 款 macOS 全能型增强程序坞（Dock）和快捷启动工具。]]></title>
+            <link>https://wangchujiang.com/quick-rss/issue/485.html</link>
+            <guid isPermaLink="false">485</guid>
+            <pubDate>Thu, 24 Dec 2026 04:42:18 GMT</pubDate>
+            <description><![CDATA[它想把 Mac 上常用的所有东西都集中到一个地方：应用程序、浏览器标签页、AI 对话、聊天、文件、音乐、系统设置和快捷操作，让你不用反复切换窗口或打开 Finder，就能快速找到并执行操作。 它不只是一个 Dock 美化工具，更像是一个整合了应用启动器、窗口管理器、文件管理器和快捷操作面板的 macOS 效率工具。]]></description>
+            <content:encoded><![CDATA[<p>它想把 Mac 上常用的所有东西都集中到一个地方：应用程序、浏览器标签页、AI 对话、聊天、文件、音乐、系统设置和快捷操作，让你不用反复切换窗口或打开 Finder，就能快速找到并执行操作。</p>
+<img alt="DockDart" src="https://github.com/user-attachments/assets/1ac89a14-617c-4a52-ab94-c35bf7aca97f">
+<p>它不只是一个 Dock 美化工具，更像是一个整合了应用启动器、窗口管理器、文件管理器和快捷操作面板的 macOS 效率工具。</p><br /><br />
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/485" target="_blank">#485</a> • 
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/new/choose" target="_blank">投稿/推荐/自荐</a> • 
+      <a href="https://wangchujiang.com/quick-rss/feeds/index.html" target="_blank">Quick RSS</a> • 
+      <a href="https://github.com/jaywcjlove" target="_blank">@jaywcjlove</a>
+      ]]></content:encoded>
+            <author>jaywcjlove</author>
+            <enclosure url="https://github.com/user-attachments/assets/1ac89a14-617c-4a52-ab94-c35bf7aca97f" length="0" type="image//user-attachments/assets/1ac89a14-617c-4a52-ab94-c35bf7aca97f"/>
+        </item>
         <item>
             <title><![CDATA[Mac 窗口切换管理 - DockGo]]></title>
             <link>https://wangchujiang.com/quick-rss/issue/484.html</link>

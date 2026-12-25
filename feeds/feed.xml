@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>quick-rss-feed</id>
     <title>Quick RSS 技术资源分享</title>
-    <updated>2026-12-24T04:43:18.613Z</updated>
+    <updated>2026-12-25T18:11:44.424Z</updated>
     <generator>Feed for Node.js</generator>
     <author>
         <name>Kenny</name>
@@ -15,6 +15,29 @@
     <logo>https://wangchujiang.com/quick-rss/assets/logo.png</logo>
     <icon>https://wangchujiang.com/quick-rss/assets/logo.png</icon>
     <rights>All rights reserved 2026, Kenny</rights>
+    <entry>
+        <title type="html"><![CDATA[Proxy Workbench：免费的开源 VPN 与代理工具（跨平台）]]></title>
+        <id>487</id>
+        <link href="https://wangchujiang.com/quick-rss/issue/487.html"/>
+        <link rel="enclosure" href="https://github.com/user-attachments/assets/580d60e8-9602-4900-bd49-912a6db9b025" type="image//user-attachments/assets/580d60e8-9602-4900-bd49-912a6db9b025"/>
+        <updated>2026-12-25T14:54:30.000Z</updated>
+        <summary type="html"><![CDATA[大家好，我是 Proxy Workbench 的维护者。它是一款免费、开源的 VPN 和代理工具，支持 Windows、macOS、Linux 和 Android。应用会从公开列表寻找服务器，在用户自己的设备上检查可用性，连接失败时可以选择其他可用服务器。也支持按目标站点检查代理、导出结果与命令行使用。无需注册或订阅。公开服务器由第三方运营，因此不保证匿名，也不建议用它传输敏感信息。希望能为周刊读]]></summary>
+        <content type="html"><![CDATA[<p>大家好，我是 Proxy Workbench 的维护者。它是一款免费、开源的 VPN 和代理工具，支持 Windows、macOS、Linux 和 Android。应用会从公开列表寻找服务器，在用户自己的设备上检查可用性，连接失败时可以选择其他可用服务器。也支持按目标站点检查代理、导出结果与命令行使用。无需注册或订阅。公开服务器由第三方运营，因此不保证匿名，也不建议用它传输敏感信息。希望能为周刊读者提供一个可独立试用和审查源码的工具。源码：<a href="https://github.com/DavidVoitenko/proxy-workbench">https://github.com/DavidVoitenko/proxy-workbench</a></p>
+<img alt="Proxy Workbench" src="https://github.com/user-attachments/assets/580d60e8-9602-4900-bd49-912a6db9b025"><br /><br />
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/487" target="_blank">#487</a> • 
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/new/choose" target="_blank">投稿/推荐/自荐</a> • 
+      <a href="https://wangchujiang.com/quick-rss/feeds/index.html" target="_blank">Quick RSS</a> • 
+      <a href="https://github.com/DavidVoitenko" target="_blank">@DavidVoitenko</a>
+      ]]></content>
+        <author>
+            <name>DavidVoitenko</name>
+            <uri>https://avatars.githubusercontent.com/u/203544926?v=4</uri>
+        </author>
+        <contributor>
+            <name>DavidVoitenko</name>
+            <uri>https://avatars.githubusercontent.com/u/203544926?v=4</uri>
+        </contributor>
+    </entry>
     <entry>
         <title type="html"><![CDATA[DockDart — 款 macOS 全能型增强程序坞（Dock）和快捷启动工具。]]></title>
         <id>485</id>

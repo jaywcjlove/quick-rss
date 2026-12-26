@@ -4,7 +4,7 @@
         <title>Quick RSS 技术资源分享</title>
         <link>https://wangchujiang.com/quick-rss/</link>
         <description>记录并分享最新的技术软件资源，持续更新，随时获取最新动态。</description>
-        <lastBuildDate>Fri, 25 Dec 2026 18:11:44 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 05:10:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>Feed for Node.js</generator>
         <language>en</language>
@@ -15,6 +15,21 @@
         </image>
         <copyright>All rights reserved 2026, Kenny</copyright>
         <atom:link href="https://wangchujiang.com/quick-rss/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[怎样安全分享网络检测报告？]]></title>
+            <link>https://wangchujiang.com/quick-rss/issue/489.html</link>
+            <guid isPermaLink="false">489</guid>
+            <pubDate>Fri, 25 Dec 2026 21:12:51 GMT</pubDate>
+            <description><![CDATA[作者自荐。发给技术支持的截图把 IP 遮住了，对方却不知道你在哪一步遇到问题。文章给出一份可复用的报障顺序，说明哪些时间、网络环境和对照结果值得保留，哪些细节应在复制、导出或分享链接前检查。 作者：Anagnoraxis。文章与介绍均有 AI 协助，原文资料核对截至 2026-11-22，具体分享功能以实际页面为准。]]></description>
+            <content:encoded><![CDATA[<p>作者自荐。发给技术支持的截图把 IP 遮住了，对方却不知道你在哪一步遇到问题。文章给出一份可复用的报障顺序，说明哪些时间、网络环境和对照结果值得保留，哪些细节应在复制、导出或分享链接前检查。</p>
+<p>作者：Anagnoraxis。文章与介绍均有 AI 协助，原文资料核对截至 2026-11-22，具体分享功能以实际页面为准。</p><br /><br />
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/489" target="_blank">#489</a> • 
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/new/choose" target="_blank">投稿/推荐/自荐</a> • 
+      <a href="https://wangchujiang.com/quick-rss/feeds/index.html" target="_blank">Quick RSS</a> • 
+      <a href="https://github.com/Anagnoraxis" target="_blank">@Anagnoraxis</a>
+      ]]></content:encoded>
+            <author>Anagnoraxis</author>
+        </item>
         <item>
             <title><![CDATA[Proxy Workbench：免费的开源 VPN 与代理工具（跨平台）]]></title>
             <link>https://wangchujiang.com/quick-rss/issue/487.html</link>

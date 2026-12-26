@@ -11,6 +11,9 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [怎样安全分享网络检测报告？](https://wangchujiang.com/quick-rss/issue/489.html) 
+
+作者自荐。发给技术支持的截图把 IP 遮住了，对方却不知道你在哪一步遇到问题。文章给出一份可复用的报障顺序，说明哪些时间、网络环境和对照结果值得保留，哪些细节应在复制、导出或分享链接前检查。 作者：Anagnoraxis。文章与介绍均有 AI 协助，原文资料核对截至 2026-11-22，具体分享功能以实际页面为准。 ([#489](https://github.com/jaywcjlove/quick-rss/issues/489) - [@Anagnoraxis](https://github.com/Anagnoraxis))
 ## [Proxy Workbench：免费的开源 VPN 与代理工具（跨平台）](https://wangchujiang.com/quick-rss/issue/487.html) 
 
 ![](https://github.com/user-attachments/assets/580d60e8-9602-4900-bd49-912a6db9b025)

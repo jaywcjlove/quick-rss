@@ -1,0 +1,16 @@
+[
+  {
+    "id": "492",
+    "url": "https://wangchujiang.com/quick-rss/issue/492.html",
+    "title": "海报只剩截图，怎样把日期变成可以继续改的 PowerPoint 文本框？",
+    "content_html": "<p>假设一张活动海报只剩截图，日期从 5 月 14 日改到 6 月 9 日。下周还可能再改一次。怎样把海报交给同事，让他自己改日期，又不用重做整页排版？</p>\n<p>我是开源工具 <a href=\"https://github.com/zuythu3-sudo/slidepeel\">SlidePeel</a> 的维护者。这里有个能直接验证的例子。</p>\n<ol>\n<li>打开<a href=\"https://zuythu3-sudo.github.io/slidepeel/date-lab.html?lang=zh\">改日期练习</a>，切换「原图」和「修补后的底图」，看看日期下面有没有残影。</li>\n<li>选一个新日期，分别保存 PNG 和 PPTX。在 PowerPoint 里点选日期，PPTX 中可以继续打字，PNG 中只会选中整张图片。</li>\n<li>换成自己的截图、PDF 或图片型 PPTX，用<a href=\"https://zuythu3-sudo.github.io/slidepeel/?mode=single&#x26;lang=zh\">单行编辑器</a>点选要改的一行。没有选中的字留在底图里。识别漏了就手动画框。</li>\n</ol>\n<p><img src=\"https://zuythu3-sudo.github.io/slidepeel/examples/workshop-office-zh.png\" alt=\"在 PowerPoint 中重新改成 6 月 12 日后保存、重开的效果\"></p>\n<p>工具免费，识别在浏览器本地完成，文件无需上传。适合简单背景上的日期、人名或数字。遇到文字压在照片或细线上，先对照原图检查修补效果。多页文件导出时只包含所选页，建议保留原稿。</p>",
+    "summary": "假设一张活动海报只剩截图，日期从 5 月 14 日改到 6 月 9 日。下周还可能再改一次。怎样把海报交给同事，让他自己改日期，又不用重做整页排版？ 我是开源工具 [SlidePeel](https://github.com/zuythu3-sudo/slidepeel) 的维护者。这里有个能直接验证的例子。 1. 打开[改日期练习](https://zuythu3-sudo.github.io/",
+    "banner_image": "https://zuythu3-sudo.github.io/slidepeel/examples/workshop-office-zh.png",
+    "date_published": "2026-12-27T00:47:44Z",
+    "author": {
+      "name": "zuythu3-sudo",
+      "link": "https://avatars.githubusercontent.com/u/232125732?v=4"
+    },
+    "markdownContent": "假设一张活动海报只剩截图，日期从 5 月 14 日改到 6 月 9 日。下周还可能再改一次。怎样把海报交给同事，让他自己改日期，又不用重做整页排版？\n\n我是开源工具 [SlidePeel](https://github.com/zuythu3-sudo/slidepeel) 的维护者。这里有个能直接验证的例子。\n\n1. 打开[改日期练习](https://zuythu3-sudo.github.io/slidepeel/date-lab.html?lang=zh)，切换「原图」和「修补后的底图」，看看日期下面有没有残影。\n2. 选一个新日期，分别保存 PNG 和 PPTX。在 PowerPoint 里点选日期，PPTX 中可以继续打字，PNG 中只会选中整张图片。\n3. 换成自己的截图、PDF 或图片型 PPTX，用[单行编辑器](https://zuythu3-sudo.github.io/slidepeel/?mode=single&lang=zh)点选要改的一行。没有选中的字留在底图里。识别漏了就手动画框。\n\n![在 PowerPoint 中重新改成 6 月 12 日后保存、重开的效果](https://zuythu3-sudo.github.io/slidepeel/examples/workshop-office-zh.png)\n\n工具免费，识别在浏览器本地完成，文件无需上传。适合简单背景上的日期、人名或数字。遇到文字压在照片或细线上，先对照原图检查修补效果。多页文件导出时只包含所选页，建议保留原稿。"
+  }
+]

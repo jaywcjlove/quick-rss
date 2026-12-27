@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [海报只剩截图，怎样把日期变成可以继续改的 PowerPoint 文本框？](https://wangchujiang.com/quick-rss/issue/492.html) 
+
+![](https://zuythu3-sudo.github.io/slidepeel/examples/workshop-office-zh.png)
+
+假设一张活动海报只剩截图，日期从 5 月 14 日改到 6 月 9 日。下周还可能再改一次。怎样把海报交给同事，让他自己改日期，又不用重做整页排版？ 我是开源工具 SlidePeel 的维护者。这里有个能直接验证的例子。 打开改日期练习，切换「原图」和「修补后的底图」，看看日期下面有没有残影。 选一个新日期，分别保存 PNG 和 PPTX。在 PowerPoint 里点选日期，PPTX 中可以继续 ([#492](https://github.com/jaywcjlove/quick-rss/issues/492) - [@zuythu3-sudo](https://github.com/zuythu3-sudo))
 ## [怎样安全分享网络检测报告？](https://wangchujiang.com/quick-rss/issue/489.html) 
 
 作者自荐。发给技术支持的截图把 IP 遮住了，对方却不知道你在哪一步遇到问题。文章给出一份可复用的报障顺序，说明哪些时间、网络环境和对照结果值得保留，哪些细节应在复制、导出或分享链接前检查。 作者：Anagnoraxis。文章与介绍均有 AI 协助，原文资料核对截至 2026-11-22，具体分享功能以实际页面为准。 ([#489](https://github.com/jaywcjlove/quick-rss/issues/489) - [@Anagnoraxis](https://github.com/Anagnoraxis))

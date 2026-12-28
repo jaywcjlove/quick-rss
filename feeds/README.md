@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [移植游戏：老 Java 手机游戏的非官方移植版](https://wangchujiang.com/quick-rss/issue/494.html) 
+
+![](https://github.com/user-attachments/assets/f03538a5-8854-4e9b-ae90-e53c8bce90d8)
+
+老 Java (J2ME) 手机游戏的非官方移植版。打开网页就能玩，不用装模拟器，也不用注册。 本项目不只是移植，还修复原版缺陷、优化画面和操作、增加新内容。《初唐风云录》和《魔界战纪》移植完成，有 Windows、macOS、Linux 和 Android 下载。另外 2 个能玩的游戏是预览版。 我们每天更新。订阅源（Atom）：https://xianliflc.github.io/java_ ([#494](https://github.com/jaywcjlove/quick-rss/issues/494) - [@xianliflc](https://github.com/xianliflc))
 ## [海报只剩截图，怎样把日期变成可以继续改的 PowerPoint 文本框？](https://wangchujiang.com/quick-rss/issue/492.html) 
 
 ![](https://zuythu3-sudo.github.io/slidepeel/examples/workshop-office-zh.png)

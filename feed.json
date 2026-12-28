@@ -11,6 +11,19 @@
     },
     "items": [
         {
+            "id": "494",
+            "content_html": "<p>老 Java (J2ME) 手机游戏的非官方移植版。打开网页就能玩，不用装模拟器，也不用注册。</p>\n<p>本项目不只是移植，还修复原版缺陷、优化画面和操作、增加新内容。《初唐风云录》和《魔界战纪》移植完成，有 Windows、macOS、Linux 和 Android 下载。另外 2 个能玩的游戏是预览版。</p>\n<img alt=\"移植游戏\" src=\"https://github.com/user-attachments/assets/f03538a5-8854-4e9b-ae90-e53c8bce90d8\">\n<p>我们每天更新。订阅源（Atom）：<a href=\"https://xianliflc.github.io/java_port_games/feed.zh-Hans.xml\">https://xianliflc.github.io/java_port_games/feed.zh-Hans.xml</a></p>\n<p>我是本项目的作者。移植版包含原版素材，与原开发商和发行商无关。移植代码大部分由 AI 工具（Claude 和 Grok）编写。</p><br /><br />\n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/494\" target=\"_blank\">#494</a> • \n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/new/choose\" target=\"_blank\">投稿/推荐/自荐</a> • \n      <a href=\"https://wangchujiang.com/quick-rss/feeds/index.html\" target=\"_blank\">Quick RSS</a> • \n      <a href=\"https://github.com/xianliflc\" target=\"_blank\">@xianliflc</a>\n      ",
+            "url": "https://wangchujiang.com/quick-rss/issue/494.html",
+            "title": "移植游戏：老 Java 手机游戏的非官方移植版",
+            "summary": "老 Java (J2ME) 手机游戏的非官方移植版。打开网页就能玩，不用装模拟器，也不用注册。 本项目不只是移植，还修复原版缺陷、优化画面和操作、增加新内容。《初唐风云录》和《魔界战纪》移植完成，有 Windows、macOS、Linux 和 Android 下载。另外 2 个能玩的游戏是预览版。 我们每天更新。订阅源（Atom）：https://xianliflc.github.io/java_",
+            "image": "https://github.com/user-attachments/assets/f03538a5-8854-4e9b-ae90-e53c8bce90d8",
+            "date_modified": "2026-12-28T04:11:13.000Z",
+            "author": {
+                "name": "xianliflc",
+                "url": "https://avatars.githubusercontent.com/u/7773105?v=4"
+            }
+        },
+        {
             "id": "492",
             "content_html": "<p>假设一张活动海报只剩截图，日期从 5 月 14 日改到 6 月 9 日。下周还可能再改一次。怎样把海报交给同事，让他自己改日期，又不用重做整页排版？</p>\n<p>我是开源工具 <a href=\"https://github.com/zuythu3-sudo/slidepeel\">SlidePeel</a> 的维护者。这里有个能直接验证的例子。</p>\n<ol>\n<li>打开<a href=\"https://zuythu3-sudo.github.io/slidepeel/date-lab.html?lang=zh\">改日期练习</a>，切换「原图」和「修补后的底图」，看看日期下面有没有残影。</li>\n<li>选一个新日期，分别保存 PNG 和 PPTX。在 PowerPoint 里点选日期，PPTX 中可以继续打字，PNG 中只会选中整张图片。</li>\n<li>换成自己的截图、PDF 或图片型 PPTX，用<a href=\"https://zuythu3-sudo.github.io/slidepeel/?mode=single&#x26;lang=zh\">单行编辑器</a>点选要改的一行。没有选中的字留在底图里。识别漏了就手动画框。</li>\n</ol>\n<p><img src=\"https://zuythu3-sudo.github.io/slidepeel/examples/workshop-office-zh.png\" alt=\"在 PowerPoint 中重新改成 6 月 12 日后保存、重开的效果\"></p>\n<p>工具免费，识别在浏览器本地完成，文件无需上传。适合简单背景上的日期、人名或数字。遇到文字压在照片或细线上，先对照原图检查修补效果。多页文件导出时只包含所选页，建议保留原稿。</p><br /><br />\n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/492\" target=\"_blank\">#492</a> • \n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/new/choose\" target=\"_blank\">投稿/推荐/自荐</a> • \n      <a href=\"https://wangchujiang.com/quick-rss/feeds/index.html\" target=\"_blank\">Quick RSS</a> • \n      <a href=\"https://github.com/zuythu3-sudo\" target=\"_blank\">@zuythu3-sudo</a>\n      ",
             "url": "https://wangchujiang.com/quick-rss/issue/492.html",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "494",
+    "url": "https://wangchujiang.com/quick-rss/issue/494.html",
+    "title": "移植游戏：老 Java 手机游戏的非官方移植版",
+    "content_html": "<p>老 Java (J2ME) 手机游戏的非官方移植版。打开网页就能玩，不用装模拟器，也不用注册。</p>\n<p>本项目不只是移植，还修复原版缺陷、优化画面和操作、增加新内容。《初唐风云录》和《魔界战纪》移植完成，有 Windows、macOS、Linux 和 Android 下载。另外 2 个能玩的游戏是预览版。</p>\n<img alt=\"移植游戏\" src=\"https://github.com/user-attachments/assets/f03538a5-8854-4e9b-ae90-e53c8bce90d8\">\n<p>我们每天更新。订阅源（Atom）：<a href=\"https://xianliflc.github.io/java_port_games/feed.zh-Hans.xml\">https://xianliflc.github.io/java_port_games/feed.zh-Hans.xml</a></p>\n<p>我是本项目的作者。移植版包含原版素材，与原开发商和发行商无关。移植代码大部分由 AI 工具（Claude 和 Grok）编写。</p>",
+    "summary": "老 Java (J2ME) 手机游戏的非官方移植版。打开网页就能玩，不用装模拟器，也不用注册。 本项目不只是移植，还修复原版缺陷、优化画面和操作、增加新内容。《初唐风云录》和《魔界战纪》移植完成，有 Windows、macOS、Linux 和 Android 下载。另外 2 个能玩的游戏是预览版。 我们每天更新。订阅源（Atom）：https://xianliflc.github.io/java_",
+    "banner_image": null,
+    "date_published": "2026-12-28T04:11:13Z",
+    "author": {
+      "name": "xianliflc",
+      "link": "https://avatars.githubusercontent.com/u/7773105?v=4"
+    },
+    "markdownContent": "老 Java (J2ME) 手机游戏的非官方移植版。打开网页就能玩，不用装模拟器，也不用注册。\n\n本项目不只是移植，还修复原版缺陷、优化画面和操作、增加新内容。《初唐风云录》和《魔界战纪》移植完成，有 Windows、macOS、Linux 和 Android 下载。另外 2 个能玩的游戏是预览版。\n\n<img  alt=\"移植游戏\" src=\"https://github.com/user-attachments/assets/f03538a5-8854-4e9b-ae90-e53c8bce90d8\" />\n\n我们每天更新。订阅源（Atom）：https://xianliflc.github.io/java_port_games/feed.zh-Hans.xml\n\n我是本项目的作者。移植版包含原版素材，与原开发商和发行商无关。移植代码大部分由 AI 工具（Claude 和 Grok）编写。"
+  },
+  {
     "id": "492",
     "url": "https://wangchujiang.com/quick-rss/issue/492.html",
     "title": "海报只剩截图，怎样把日期变成可以继续改的 PowerPoint 文本框？",

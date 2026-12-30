@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [ZYZHeartbeat v5.1.4 — Windows任务栏网速/内存/显卡/功耗/帧率监控（作者自荐）](https://wangchujiang.com/quick-rss/issue/501.html) 
+
+![](https://github.com/user-attachments/assets/69178061-99f0-46d9-b43a-f6d1efa752a1)
+
+披露：我是作者 youzhi1701，此为软件自荐。ZYZHeartbeat v5.1.4 是 Windows 10/11 x64 任务栏常驻监控工具（非AI工具），在任务栏直接查看实时网速、内存、显卡利用率/温度/显存、CPU/GPU功耗与前台帧率，支持多显示器、深浅色与指标自定义。仓库公开源码，README注明尚未指定统一开源许可证。 ([#501](https://github.com/jaywcjlove/quick-rss/issues/501) - [@youzhi1701](https://github.com/youzhi1701))
 ## [移植游戏：老 Java 手机游戏的非官方移植版](https://wangchujiang.com/quick-rss/issue/494.html) 
 
 ![](https://github.com/user-attachments/assets/f03538a5-8854-4e9b-ae90-e53c8bce90d8)

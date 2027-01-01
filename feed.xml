@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>quick-rss-feed</id>
     <title>Quick RSS 技术资源分享</title>
-    <updated>2026-12-30T13:48:17.666Z</updated>
+    <updated>2027-01-01T07:32:47.572Z</updated>
     <generator>Feed for Node.js</generator>
     <author>
         <name>Kenny</name>
@@ -14,7 +14,31 @@
     <subtitle>记录并分享最新的技术软件资源，持续更新，随时获取最新动态。</subtitle>
     <logo>https://wangchujiang.com/quick-rss/assets/logo.png</logo>
     <icon>https://wangchujiang.com/quick-rss/assets/logo.png</icon>
-    <rights>All rights reserved 2026, Kenny</rights>
+    <rights>All rights reserved 2027, Kenny</rights>
+    <entry>
+        <title type="html"><![CDATA[Littmann — 专门为 iOS 开发者设计的 App 体积分析与代码清理工具，提供原生 macOS 图形界面和命令行工具（CLI）。]]></title>
+        <id>503</id>
+        <link href="https://wangchujiang.com/quick-rss/issue/503.html"/>
+        <link rel="enclosure" href="https://github.com/user-attachments/assets/aaefceb2-9291-4178-8d05-a90bfb7786ab" type="image//user-attachments/assets/aaefceb2-9291-4178-8d05-a90bfb7786ab"/>
+        <updated>2027-01-01T07:32:22.000Z</updated>
+        <summary type="html"><![CDATA[它可以帮你检查一个 iOS App 为什么这么大，找出哪些文件、图片、代码和依赖库占用了空间，以及哪些内容可能根本不需要打包进去。 它有点像 iOS App 的「体检工具」，目标是帮助开发者减小安装包体积。]]></summary>
+        <content type="html"><![CDATA[<p>它可以帮你检查一个 iOS App 为什么这么大，找出哪些文件、图片、代码和依赖库占用了空间，以及哪些内容可能根本不需要打包进去。</p>
+<img alt="Littmann" src="https://github.com/user-attachments/assets/aaefceb2-9291-4178-8d05-a90bfb7786ab">
+<p>它有点像 iOS App 的「体检工具」，目标是帮助开发者减小安装包体积。</p><br /><br />
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/503" target="_blank">#503</a> • 
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/new/choose" target="_blank">投稿/推荐/自荐</a> • 
+      <a href="https://wangchujiang.com/quick-rss/feeds/index.html" target="_blank">Quick RSS</a> • 
+      <a href="https://github.com/jaywcjlove" target="_blank">@jaywcjlove</a>
+      ]]></content>
+        <author>
+            <name>jaywcjlove</name>
+            <uri>https://avatars.githubusercontent.com/u/1680273?v=4</uri>
+        </author>
+        <contributor>
+            <name>jaywcjlove</name>
+            <uri>https://avatars.githubusercontent.com/u/1680273?v=4</uri>
+        </contributor>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ZYZHeartbeat v5.1.4 — Windows任务栏网速/内存/显卡/功耗/帧率监控（作者自荐）]]></title>
         <id>501</id>

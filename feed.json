@@ -11,6 +11,19 @@
     },
     "items": [
         {
+            "id": "505",
+            "content_html": "<p>OmniGet 是免费开源（GPL-3.0）的桌面下载器，用 Rust（Tauri）和 Svelte 编写，支持 Windows、macOS 和 Linux。粘贴链接就可以保存视频、音频和图片，也支持种子和直链文件，重启后可以继续未完成的任务。macOS 版已经过 Apple 公证。</p>\n<img alt=\"OmniGet\" src=\"https://github.com/user-attachments/assets/5dc4448b-e0fb-43e5-8f1f-217861d92d32\">\n<p>应用内置默认只监听本机地址的 MCP 服务器，Claude Code、Codex 等智能体在用户授权后可以查询视频信息、读取字幕并管理下载。</p>\n<p><strong>目前的限制</strong></p>\n<ul>\n<li>由智能体发起下载，目前只支持 macOS；在 Windows 和 Linux 上，智能体可以查询信息，下载由用户在界面里开始。</li>\n<li>Linux 只有 x86_64 版本。</li>\n<li>Windows 版使用测试证书，安装时可能出现安全提示。每个版本都附有 SHA256SUMS，可以核对文件。</li>\n<li>网站支持来自 yt-dlp 和 gallery-dl，网站改版后可能需要等它们更新。</li>\n<li>官网：<a href=\"https://getomniget.com/zh\">https://getomniget.com/zh</a></li>\n<li>我是作者，属于自荐。</li>\n</ul><br /><br />\n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/505\" target=\"_blank\">#505</a> • \n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/new/choose\" target=\"_blank\">投稿/推荐/自荐</a> • \n      <a href=\"https://wangchujiang.com/quick-rss/feeds/index.html\" target=\"_blank\">Quick RSS</a> • \n      <a href=\"https://github.com/tonhowtf\" target=\"_blank\">@tonhowtf</a>\n      ",
+            "url": "https://wangchujiang.com/quick-rss/issue/505.html",
+            "title": "OmniGet：支持视频、种子和直链的开源桌面下载器",
+            "summary": "OmniGet 是免费开源（GPL-3.0）的桌面下载器，用 Rust（Tauri）和 Svelte 编写，支持 Windows、macOS 和 Linux。粘贴链接就可以保存视频、音频和图片，也支持种子和直链文件，重启后可以继续未完成的任务。macOS 版已经过 Apple 公证。 应用内置默认只监听本机地址的 MCP 服务器，Claude Code、Codex 等智能体在用户授权后可以查询视频",
+            "image": "https://github.com/user-attachments/assets/5dc4448b-e0fb-43e5-8f1f-217861d92d32",
+            "date_modified": "2027-01-01T08:45:50.000Z",
+            "author": {
+                "name": "tonhowtf",
+                "url": "https://avatars.githubusercontent.com/u/58658417?v=4"
+            }
+        },
+        {
             "id": "504",
             "content_html": "<p>你可以让 AI 帮你制作各种桌面小工具，然后把它们放在 macOS 菜单栏、Windows 系统托盘、桌面小组件或屏幕边缘。</p>\n<img alt=\"Metrix.Bar\" src=\"https://github.com/user-attachments/assets/56d3c69b-8230-4cf4-9890-53f9b220140b\">\n<video muted controls style=\"max-height:640px;\" src=\"https://github.com/user-attachments/assets/0155d419-b9a7-440d-a3a4-cbe7ca0c0ee0?title=Metrix.Bar&#x26;rehype=video\"></video>\n<p>它有点像一个可以让 AI 自己开发和安装桌面插件的平台。</p><br /><br />\n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/504\" target=\"_blank\">#504</a> • \n      <a href=\"https://github.com/jaywcjlove/quick-rss/issues/new/choose\" target=\"_blank\">投稿/推荐/自荐</a> • \n      <a href=\"https://wangchujiang.com/quick-rss/feeds/index.html\" target=\"_blank\">Quick RSS</a> • \n      <a href=\"https://github.com/jaywcjlove\" target=\"_blank\">@jaywcjlove</a>\n      ",
             "url": "https://wangchujiang.com/quick-rss/issue/504.html",

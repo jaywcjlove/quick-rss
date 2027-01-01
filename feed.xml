@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>quick-rss-feed</id>
     <title>Quick RSS 技术资源分享</title>
-    <updated>2027-01-01T07:32:47.572Z</updated>
+    <updated>2027-01-01T07:36:36.912Z</updated>
     <generator>Feed for Node.js</generator>
     <author>
         <name>Kenny</name>
@@ -15,6 +15,31 @@
     <logo>https://wangchujiang.com/quick-rss/assets/logo.png</logo>
     <icon>https://wangchujiang.com/quick-rss/assets/logo.png</icon>
     <rights>All rights reserved 2027, Kenny</rights>
+    <entry>
+        <title type="html"><![CDATA[Metrix.Bar — 利用 AI 创建桌面小工具（Mini Apps）的跨平台应用平台。]]></title>
+        <id>504</id>
+        <link href="https://wangchujiang.com/quick-rss/issue/504.html"/>
+        <link rel="enclosure" href="https://github.com/user-attachments/assets/56d3c69b-8230-4cf4-9890-53f9b220140b" type="image//user-attachments/assets/56d3c69b-8230-4cf4-9890-53f9b220140b"/>
+        <updated>2027-01-01T07:34:27.000Z</updated>
+        <summary type="html"><![CDATA[你可以让 AI 帮你制作各种桌面小工具，然后把它们放在 macOS 菜单栏、Windows 系统托盘、桌面小组件或屏幕边缘。 它有点像一个可以让 AI 自己开发和安装桌面插件的平台。]]></summary>
+        <content type="html"><![CDATA[<p>你可以让 AI 帮你制作各种桌面小工具，然后把它们放在 macOS 菜单栏、Windows 系统托盘、桌面小组件或屏幕边缘。</p>
+<img alt="Metrix.Bar" src="https://github.com/user-attachments/assets/56d3c69b-8230-4cf4-9890-53f9b220140b">
+<video muted controls style="max-height:640px;" src="https://github.com/user-attachments/assets/0155d419-b9a7-440d-a3a4-cbe7ca0c0ee0?title=Metrix.Bar&#x26;rehype=video"></video>
+<p>它有点像一个可以让 AI 自己开发和安装桌面插件的平台。</p><br /><br />
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/504" target="_blank">#504</a> • 
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/new/choose" target="_blank">投稿/推荐/自荐</a> • 
+      <a href="https://wangchujiang.com/quick-rss/feeds/index.html" target="_blank">Quick RSS</a> • 
+      <a href="https://github.com/jaywcjlove" target="_blank">@jaywcjlove</a>
+      ]]></content>
+        <author>
+            <name>jaywcjlove</name>
+            <uri>https://avatars.githubusercontent.com/u/1680273?v=4</uri>
+        </author>
+        <contributor>
+            <name>jaywcjlove</name>
+            <uri>https://avatars.githubusercontent.com/u/1680273?v=4</uri>
+        </contributor>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Littmann — 专门为 iOS 开发者设计的 App 体积分析与代码清理工具，提供原生 macOS 图形界面和命令行工具（CLI）。]]></title>
         <id>503</id>

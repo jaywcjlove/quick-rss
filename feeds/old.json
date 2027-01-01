@@ -1,5 +1,19 @@
 [
   {
+    "id": "505",
+    "url": "https://wangchujiang.com/quick-rss/issue/505.html",
+    "title": "OmniGet：支持视频、种子和直链的开源桌面下载器",
+    "content_html": "<p>OmniGet 是免费开源（GPL-3.0）的桌面下载器，用 Rust（Tauri）和 Svelte 编写，支持 Windows、macOS 和 Linux。粘贴链接就可以保存视频、音频和图片，也支持种子和直链文件，重启后可以继续未完成的任务。macOS 版已经过 Apple 公证。</p>\n<img alt=\"OmniGet\" src=\"https://github.com/user-attachments/assets/5dc4448b-e0fb-43e5-8f1f-217861d92d32\">\n<p>应用内置默认只监听本机地址的 MCP 服务器，Claude Code、Codex 等智能体在用户授权后可以查询视频信息、读取字幕并管理下载。</p>\n<p><strong>目前的限制</strong></p>\n<ul>\n<li>由智能体发起下载，目前只支持 macOS；在 Windows 和 Linux 上，智能体可以查询信息，下载由用户在界面里开始。</li>\n<li>Linux 只有 x86_64 版本。</li>\n<li>Windows 版使用测试证书，安装时可能出现安全提示。每个版本都附有 SHA256SUMS，可以核对文件。</li>\n<li>网站支持来自 yt-dlp 和 gallery-dl，网站改版后可能需要等它们更新。</li>\n<li>官网：<a href=\"https://getomniget.com/zh\">https://getomniget.com/zh</a></li>\n<li>我是作者，属于自荐。</li>\n</ul>",
+    "summary": "OmniGet 是免费开源（GPL-3.0）的桌面下载器，用 Rust（Tauri）和 Svelte 编写，支持 Windows、macOS 和 Linux。粘贴链接就可以保存视频、音频和图片，也支持种子和直链文件，重启后可以继续未完成的任务。macOS 版已经过 Apple 公证。 应用内置默认只监听本机地址的 MCP 服务器，Claude Code、Codex 等智能体在用户授权后可以查询视频",
+    "banner_image": null,
+    "date_published": "2027-01-01T08:45:50Z",
+    "author": {
+      "name": "tonhowtf",
+      "link": "https://avatars.githubusercontent.com/u/58658417?v=4"
+    },
+    "markdownContent": "OmniGet 是免费开源（GPL-3.0）的桌面下载器，用 Rust（Tauri）和 Svelte 编写，支持 Windows、macOS 和 Linux。粘贴链接就可以保存视频、音频和图片，也支持种子和直链文件，重启后可以继续未完成的任务。macOS 版已经过 Apple 公证。\n\n<img alt=\"OmniGet\" src=\"https://github.com/user-attachments/assets/5dc4448b-e0fb-43e5-8f1f-217861d92d32\" />\n\n应用内置默认只监听本机地址的 MCP 服务器，Claude Code、Codex 等智能体在用户授权后可以查询视频信息、读取字幕并管理下载。\n\n**目前的限制**\n\n- 由智能体发起下载，目前只支持 macOS；在 Windows 和 Linux 上，智能体可以查询信息，下载由用户在界面里开始。\n- Linux 只有 x86_64 版本。\n- Windows 版使用测试证书，安装时可能出现安全提示。每个版本都附有 SHA256SUMS，可以核对文件。\n- 网站支持来自 yt-dlp 和 gallery-dl，网站改版后可能需要等它们更新。\n- 官网：https://getomniget.com/zh\n- 我是作者，属于自荐。"
+  },
+  {
     "id": "504",
     "url": "https://wangchujiang.com/quick-rss/issue/504.html",
     "title": "Metrix.Bar — 利用 AI 创建桌面小工具（Mini Apps）的跨平台应用平台。",

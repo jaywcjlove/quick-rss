@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [OmniGet：支持视频、种子和直链的开源桌面下载器](https://wangchujiang.com/quick-rss/issue/505.html) 
+
+![](https://github.com/user-attachments/assets/5dc4448b-e0fb-43e5-8f1f-217861d92d32)
+
+OmniGet 是免费开源（GPL-3.0）的桌面下载器，用 Rust（Tauri）和 Svelte 编写，支持 Windows、macOS 和 Linux。粘贴链接就可以保存视频、音频和图片，也支持种子和直链文件，重启后可以继续未完成的任务。macOS 版已经过 Apple 公证。 应用内置默认只监听本机地址的 MCP 服务器，Claude Code、Codex 等智能体在用户授权后可以查询视频 ([#505](https://github.com/jaywcjlove/quick-rss/issues/505) - [@tonhowtf](https://github.com/tonhowtf))
 ## [Metrix.Bar — 利用 AI 创建桌面小工具（Mini Apps）的跨平台应用平台。](https://wangchujiang.com/quick-rss/issue/504.html) 
 
 ![](https://github.com/user-attachments/assets/56d3c69b-8230-4cf4-9890-53f9b220140b)

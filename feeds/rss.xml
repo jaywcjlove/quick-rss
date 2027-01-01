@@ -4,7 +4,7 @@
         <title>Quick RSS 技术资源分享</title>
         <link>https://wangchujiang.com/quick-rss/</link>
         <description>记录并分享最新的技术软件资源，持续更新，随时获取最新动态。</description>
-        <lastBuildDate>Fri, 01 Jan 2027 07:36:36 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 15:29:48 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>Feed for Node.js</generator>
         <language>en</language>
@@ -15,6 +15,32 @@
         </image>
         <copyright>All rights reserved 2027, Kenny</copyright>
         <atom:link href="https://wangchujiang.com/quick-rss/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[OmniGet：支持视频、种子和直链的开源桌面下载器]]></title>
+            <link>https://wangchujiang.com/quick-rss/issue/505.html</link>
+            <guid isPermaLink="false">505</guid>
+            <pubDate>Fri, 01 Jan 2027 08:45:50 GMT</pubDate>
+            <description><![CDATA[OmniGet 是免费开源（GPL-3.0）的桌面下载器，用 Rust（Tauri）和 Svelte 编写，支持 Windows、macOS 和 Linux。粘贴链接就可以保存视频、音频和图片，也支持种子和直链文件，重启后可以继续未完成的任务。macOS 版已经过 Apple 公证。 应用内置默认只监听本机地址的 MCP 服务器，Claude Code、Codex 等智能体在用户授权后可以查询视频]]></description>
+            <content:encoded><![CDATA[<p>OmniGet 是免费开源（GPL-3.0）的桌面下载器，用 Rust（Tauri）和 Svelte 编写，支持 Windows、macOS 和 Linux。粘贴链接就可以保存视频、音频和图片，也支持种子和直链文件，重启后可以继续未完成的任务。macOS 版已经过 Apple 公证。</p>
+<img alt="OmniGet" src="https://github.com/user-attachments/assets/5dc4448b-e0fb-43e5-8f1f-217861d92d32">
+<p>应用内置默认只监听本机地址的 MCP 服务器，Claude Code、Codex 等智能体在用户授权后可以查询视频信息、读取字幕并管理下载。</p>
+<p><strong>目前的限制</strong></p>
+<ul>
+<li>由智能体发起下载，目前只支持 macOS；在 Windows 和 Linux 上，智能体可以查询信息，下载由用户在界面里开始。</li>
+<li>Linux 只有 x86_64 版本。</li>
+<li>Windows 版使用测试证书，安装时可能出现安全提示。每个版本都附有 SHA256SUMS，可以核对文件。</li>
+<li>网站支持来自 yt-dlp 和 gallery-dl，网站改版后可能需要等它们更新。</li>
+<li>官网：<a href="https://getomniget.com/zh">https://getomniget.com/zh</a></li>
+<li>我是作者，属于自荐。</li>
+</ul><br /><br />
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/505" target="_blank">#505</a> • 
+      <a href="https://github.com/jaywcjlove/quick-rss/issues/new/choose" target="_blank">投稿/推荐/自荐</a> • 
+      <a href="https://wangchujiang.com/quick-rss/feeds/index.html" target="_blank">Quick RSS</a> • 
+      <a href="https://github.com/tonhowtf" target="_blank">@tonhowtf</a>
+      ]]></content:encoded>
+            <author>tonhowtf</author>
+            <enclosure url="https://github.com/user-attachments/assets/5dc4448b-e0fb-43e5-8f1f-217861d92d32" length="0" type="image//user-attachments/assets/5dc4448b-e0fb-43e5-8f1f-217861d92d32"/>
+        </item>
         <item>
             <title><![CDATA[Metrix.Bar — 利用 AI 创建桌面小工具（Mini Apps）的跨平台应用平台。]]></title>
             <link>https://wangchujiang.com/quick-rss/issue/504.html</link>

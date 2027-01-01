@@ -1,0 +1,16 @@
+[
+  {
+    "id": "503",
+    "url": "https://wangchujiang.com/quick-rss/issue/503.html",
+    "title": "Littmann — 专门为 iOS 开发者设计的 App 体积分析与代码清理工具，提供原生 macOS 图形界面和命令行工具（CLI）。",
+    "content_html": "<p>它可以帮你检查一个 iOS App 为什么这么大，找出哪些文件、图片、代码和依赖库占用了空间，以及哪些内容可能根本不需要打包进去。</p>\n<img alt=\"Littmann\" src=\"https://github.com/user-attachments/assets/aaefceb2-9291-4178-8d05-a90bfb7786ab\">\n<p>它有点像 iOS App 的「体检工具」，目标是帮助开发者减小安装包体积。</p>",
+    "summary": "它可以帮你检查一个 iOS App 为什么这么大，找出哪些文件、图片、代码和依赖库占用了空间，以及哪些内容可能根本不需要打包进去。 它有点像 iOS App 的「体检工具」，目标是帮助开发者减小安装包体积。",
+    "banner_image": null,
+    "date_published": "2027-01-01T07:32:22Z",
+    "author": {
+      "name": "jaywcjlove",
+      "link": "https://avatars.githubusercontent.com/u/1680273?v=4"
+    },
+    "markdownContent": "它可以帮你检查一个 iOS App 为什么这么大，找出哪些文件、图片、代码和依赖库占用了空间，以及哪些内容可能根本不需要打包进去。\n\n<img alt=\"Littmann\" src=\"https://github.com/user-attachments/assets/aaefceb2-9291-4178-8d05-a90bfb7786ab\" />\n\n它有点像 iOS App 的「体检工具」，目标是帮助开发者减小安装包体积。"
+  }
+]

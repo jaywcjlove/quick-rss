@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [Littmann — 专门为 iOS 开发者设计的 App 体积分析与代码清理工具，提供原生 macOS 图形界面和命令行工具（CLI）。](https://wangchujiang.com/quick-rss/issue/503.html) 
+
+![](https://github.com/user-attachments/assets/aaefceb2-9291-4178-8d05-a90bfb7786ab)
+
+它可以帮你检查一个 iOS App 为什么这么大，找出哪些文件、图片、代码和依赖库占用了空间，以及哪些内容可能根本不需要打包进去。 它有点像 iOS App 的「体检工具」，目标是帮助开发者减小安装包体积。 ([#503](https://github.com/jaywcjlove/quick-rss/issues/503) - [@jaywcjlove](https://github.com/jaywcjlove))
 ## [ZYZHeartbeat v5.1.4 — Windows任务栏网速/内存/显卡/功耗/帧率监控（作者自荐）](https://wangchujiang.com/quick-rss/issue/501.html) 
 
 ![](https://github.com/user-attachments/assets/69178061-99f0-46d9-b43a-f6d1efa752a1)

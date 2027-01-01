@@ -11,6 +11,11 @@ https://wangchujiang.com/quick-rss/feed.xml
 
 <!--RSS_LIST_START-->
 
+## [Metrix.Bar — 利用 AI 创建桌面小工具（Mini Apps）的跨平台应用平台。](https://wangchujiang.com/quick-rss/issue/504.html) 
+
+![](https://github.com/user-attachments/assets/56d3c69b-8230-4cf4-9890-53f9b220140b)
+
+你可以让 AI 帮你制作各种桌面小工具，然后把它们放在 macOS 菜单栏、Windows 系统托盘、桌面小组件或屏幕边缘。 它有点像一个可以让 AI 自己开发和安装桌面插件的平台。 ([#504](https://github.com/jaywcjlove/quick-rss/issues/504) - [@jaywcjlove](https://github.com/jaywcjlove))
 ## [Littmann — 专门为 iOS 开发者设计的 App 体积分析与代码清理工具，提供原生 macOS 图形界面和命令行工具（CLI）。](https://wangchujiang.com/quick-rss/issue/503.html) 
 
 ![](https://github.com/user-attachments/assets/aaefceb2-9291-4178-8d05-a90bfb7786ab)

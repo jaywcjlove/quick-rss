@@ -1,5 +1,19 @@
 [
   {
+    "id": "504",
+    "url": "https://wangchujiang.com/quick-rss/issue/504.html",
+    "title": "Metrix.Bar — 利用 AI 创建桌面小工具（Mini Apps）的跨平台应用平台。",
+    "content_html": "<p>你可以让 AI 帮你制作各种桌面小工具，然后把它们放在 macOS 菜单栏、Windows 系统托盘、桌面小组件或屏幕边缘。</p>\n<img alt=\"Metrix.Bar\" src=\"https://github.com/user-attachments/assets/56d3c69b-8230-4cf4-9890-53f9b220140b\">\n<video muted controls style=\"max-height:640px;\" src=\"https://github.com/user-attachments/assets/0155d419-b9a7-440d-a3a4-cbe7ca0c0ee0?title=Metrix.Bar&#x26;rehype=video\"></video>\n<p>它有点像一个可以让 AI 自己开发和安装桌面插件的平台。</p>",
+    "summary": "你可以让 AI 帮你制作各种桌面小工具，然后把它们放在 macOS 菜单栏、Windows 系统托盘、桌面小组件或屏幕边缘。 https://github.com/user-attachments/assets/0155d419-b9a7-440d-a3a4-cbe7ca0c0ee0?title=Metrix.Bar&rehype=video 它有点像一个可以让 AI 自己开发和安装桌面插件的平台",
+    "banner_image": null,
+    "date_published": "2027-01-01T07:34:27Z",
+    "author": {
+      "name": "jaywcjlove",
+      "link": "https://avatars.githubusercontent.com/u/1680273?v=4"
+    },
+    "markdownContent": "你可以让 AI 帮你制作各种桌面小工具，然后把它们放在 macOS 菜单栏、Windows 系统托盘、桌面小组件或屏幕边缘。\n\n<img  alt=\"Metrix.Bar\" src=\"https://github.com/user-attachments/assets/56d3c69b-8230-4cf4-9890-53f9b220140b\" />\n\nhttps://github.com/user-attachments/assets/0155d419-b9a7-440d-a3a4-cbe7ca0c0ee0?title=Metrix.Bar&rehype=video\n\n它有点像一个可以让 AI 自己开发和安装桌面插件的平台。"
+  },
+  {
     "id": "503",
     "url": "https://wangchujiang.com/quick-rss/issue/503.html",
     "title": "Littmann — 专门为 iOS 开发者设计的 App 体积分析与代码清理工具，提供原生 macOS 图形界面和命令行工具（CLI）。",
